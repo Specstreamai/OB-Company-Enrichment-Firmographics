@@ -3,19 +3,6 @@ name: Nimble
 env:
 - NIMBLE_API_KEY
 setups:
-  nimble-agents:
-    class: main
-    endpoint: POST https://sdk.nimbleway.com/v2/agents/runs
-    settings:
-      use_case: enrichment
-      effort: high
-      output_schema: enrichment
-      max_workers: 5
-    pricing:
-      usd: 0.5
-      unit: agent run
-      source: https://docs.nimbleway.com/nimble-sdk/web-search-agents/efforts
-      note: Effort high, $0.50 per run.
   nimble-agents-medium:
     class: main
     endpoint: POST https://sdk.nimbleway.com/v2/agents/runs

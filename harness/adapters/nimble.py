@@ -1,8 +1,8 @@
 """Nimble, in two forms.
 
 Search setups (nimble-lite, nimble-standard) run one Nimble search, then an OpenAI model reads only the returned
-titles and snippets into the shared schema. Agent setups (nimble-agents, nimble-agents-medium) start one Nimble agent
-run per company at the setup's `effort` and poll it until it finishes.
+titles and snippets into the shared schema. The agent setup (nimble-agents-medium) starts one Nimble agent
+run per company at the setup's `effort` and polls it until it finishes.
 """
 from __future__ import annotations
 
